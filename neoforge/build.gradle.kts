@@ -30,7 +30,7 @@ loom {
         )
     }
 
-    neoForge.convertAccessWideners(tasks.shadowJar, "examplemod.accesswidener")
+    neoForge.convertAccessWideners(tasks.shadowJar, "examplemod.classTweaker")
 }
 
 dependencies {

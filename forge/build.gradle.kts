@@ -21,7 +21,7 @@ loom {
     accessWidenerPath.set(project(":common").loom.accessWidenerPath)
 
     forge {
-        convertAccessWideners(tasks.shadowJar, "examplemod.accesswidener")
+        convertAccessWideners(tasks.shadowJar, "examplemod.classTweaker")
         mixinConfigs.set(listOf("examplemod.mixins.json", "examplemod-common.mixins.json"))
     }
 
